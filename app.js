@@ -75,6 +75,19 @@ async function loadJSON(url) {
 // ---------------------------------------------------------------------------
 let audioCtx = null;
 const soundOk = new Map();   // url -> true/false once we've tried it
+let currentAudio = null;     // currently playing <audio> element, so flips cut it off
+let soundRequestId = 0;      // cancels stale async plays if another card is flipped
+
+function stopCurrentSound() {
+  soundRequestId++;
+  if (currentAudio) {
+    try {
+      currentAudio.pause();
+      currentAudio.currentTime = 0;
+    } catch (e) {}
+    currentAudio = null;
+  }
+}
 
 function getAudioCtx() {
   if (!audioCtx) {
@@ -119,11 +132,14 @@ function playFanfare() {
   tone(1318.5, 0.55, 0.5, "sine", 0.16);
 }
 
-/** Try to play an audio file. Resolves true if it started playing. */
+/** Try to play an audio file, cutting off any earlier sound. Resolves true if started. */
 function playFile(url) {
+  stopCurrentSound();
+  const reqId = soundRequestId;
   return new Promise((resolve) => {
     if (soundOk.get(url) === false) { resolve(false); return; }
     const audio = new Audio(url);
+    currentAudio = audio;
     let settled = false;
     const done = (ok) => {
       if (settled) return;
@@ -131,24 +147,47 @@ function playFile(url) {
       soundOk.set(url, ok);
       resolve(ok);
     };
-    audio.addEventListener("error", () => done(false), { once: true });
+    audio.addEventListener("ended", () => {
+      if (currentAudio === audio) currentAudio = null;
+    }, { once: true });
+    audio.addEventListener("error", () => {
+      if (currentAudio === audio) currentAudio = null;
+      done(false);
+    }, { once: true });
     const p = audio.play();
-    if (p && p.then) p.then(() => done(true)).catch(() => done(false));
-    else done(true);
+    if (p && p.then) {
+      p.then(() => {
+        if (reqId !== soundRequestId) {
+          try { audio.pause(); audio.currentTime = 0; } catch (e) {}
+          done(true);
+          return;
+        }
+        done(true);
+      }).catch(() => {
+        if (currentAudio === audio) currentAudio = null;
+        done(false);
+      });
+    } else {
+      done(true);
+    }
   });
 }
 
 /** Card sound if the deck provides one and it loads; otherwise the chime. */
 async function playCardSound(card, kind) {
+  stopCurrentSound();
   if (!state.soundOn) return;
+  const reqId = soundRequestId;
   if (card && card.sound && state.deckId) {
     const ok = await playFile(deckFile(state.deckId, card.sound));
     if (ok) return;
+    if (reqId !== soundRequestId - 1) return; // superseded by a newer flip
   }
   playChime(kind);
 }
 
 async function playWinSound() {
+  stopCurrentSound();
   if (!state.soundOn) return;
   if (state.deck && state.deck.winSound) {
     const ok = await playFile(deckFile(state.deckId, state.deck.winSound));
@@ -159,6 +198,7 @@ async function playWinSound() {
 
 function setSound(on) {
   state.soundOn = on;
+  if (!on) stopCurrentSound();
   writeStorage(STORAGE_SOUND, on ? "on" : "off");
   const btn = $("soundBtn");
   btn.textContent = on ? "🔊" : "🔇";
@@ -227,6 +267,7 @@ function startGame(deckId) {
   const deck = state.decks[deckId];
   if (!deck) return;
 
+  stopCurrentSound();
   state.gameToken++;
   state.deckId = deckId;
   state.deck = deck;
