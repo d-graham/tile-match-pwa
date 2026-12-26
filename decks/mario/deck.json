@@ -1,0 +1,106 @@
+{
+  "name": "Super Mario Bros",
+  "accentColor": "#E52521",
+  "cardBackColor": "#1B4DB1",
+  "cardBackSymbol": "⭐",
+  "coverImage": "images/mario.jpg",
+  "winSound": "sounds/win.wav",
+  "cards": [
+    {
+      "id": "mario",
+      "name": "Mario",
+      "image": "images/mario.jpg",
+      "sound": "sounds/mario.wav"
+    },
+    {
+      "id": "kuribo_shoe",
+      "name": "Shoe Mario",
+      "image": "images/kuribo_shoe.jpg",
+      "sound": "sounds/kuribo_shoe.wav"
+    },
+    {
+      "id": "luigi",
+      "name": "Luigi",
+      "image": "images/luigi.jpg",
+      "sound": "sounds/luigi.wav"
+    },
+    {
+      "id": "bowser",
+      "name": "Bowser",
+      "image": "images/bowser.jpg",
+      "sound": "sounds/bowser.wav"
+    },
+    {
+      "id": "koopa",
+      "name": "Koopa Troopa",
+      "image": "images/koopa.jpg",
+      "sound": "sounds/koopa.wav"
+    },
+    {
+      "id": "goomba",
+      "name": "Goomba",
+      "image": "images/goomba.jpg",
+      "sound": "sounds/goomba.wav"
+    },
+    {
+      "id": "peach",
+      "name": "Princess Toadstool",
+      "image": "images/peach.jpg",
+      "sound": "sounds/peach.wav"
+    },
+    {
+      "id": "rosalina",
+      "name": "Princess Rosalina",
+      "image": "images/rosalina.jpg",
+      "sound": "sounds/rosalina.wav"
+    },
+    {
+      "id": "coin",
+      "name": "Gold Coin",
+      "image": "images/coin.jpg",
+      "sound": "sounds/coin.wav"
+    },
+    {
+      "id": "super_mushroom",
+      "name": "Super Mushroom",
+      "image": "images/super_mushroom.jpg",
+      "sound": "sounds/super_mushroom.wav"
+    },
+    {
+      "id": "fire_flower",
+      "name": "Fire Flower",
+      "image": "images/fire_flower.jpg",
+      "sound": "sounds/fire_flower.wav"
+    },
+    {
+      "id": "super_star",
+      "name": "Super Star",
+      "image": "images/super_star.jpg",
+      "sound": "sounds/super_star.wav"
+    },
+    {
+      "id": "one_up",
+      "name": "1-Up Mushroom",
+      "image": "images/one_up.jpg",
+      "sound": "sounds/one_up.wav"
+    },
+    {
+      "id": "warp_pipe",
+      "name": "Warp Pipe",
+      "image": "images/warp_pipe.jpg",
+      "sound": "sounds/warp_pipe.wav"
+    },
+    {
+      "id": "question_block",
+      "name": "? Block",
+      "image": "images/question_block.jpg",
+      "sound": "sounds/question_block.wav"
+    },
+    {
+      "id": "yoshi",
+      "name": "Yoshi",
+      "image": "images/yoshi.jpg",
+      "sound": "sounds/yoshi.wav"
+    }
+  ]
+}

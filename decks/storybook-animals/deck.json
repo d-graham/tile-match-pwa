@@ -1,0 +1,106 @@
+{
+  "name": "Storybook Animals",
+  "accentColor": "#5E8C4A",
+  "cardBackColor": "#3B5233",
+  "cardBackSymbol": "🌿",
+  "coverImage": "images/bunny.jpg",
+  "winSound": "sounds/win.wav",
+  "cards": [
+    {
+      "id": "bunny",
+      "name": "Bunny",
+      "image": "images/bunny.jpg",
+      "sound": "sounds/bunny.wav"
+    },
+    {
+      "id": "owl",
+      "name": "Barn Owl",
+      "image": "images/owl.jpg",
+      "sound": "sounds/owl.wav"
+    },
+    {
+      "id": "fox",
+      "name": "Red Fox",
+      "image": "images/fox.jpg",
+      "sound": "sounds/fox.wav"
+    },
+    {
+      "id": "frog",
+      "name": "Pond Frog",
+      "image": "images/frog.jpg",
+      "sound": "sounds/frog.wav"
+    },
+    {
+      "id": "duckling",
+      "name": "Duckling",
+      "image": "images/duckling.jpg",
+      "sound": "sounds/duckling.wav"
+    },
+    {
+      "id": "squirrel",
+      "name": "Red Squirrel",
+      "image": "images/squirrel.jpg",
+      "sound": "sounds/squirrel.wav"
+    },
+    {
+      "id": "hedgehog",
+      "name": "Hedgehog",
+      "image": "images/hedgehog.jpg",
+      "sound": "sounds/hedgehog.wav"
+    },
+    {
+      "id": "robin",
+      "name": "Songbird",
+      "image": "images/robin.jpg",
+      "sound": "sounds/robin.wav"
+    },
+    {
+      "id": "fawn",
+      "name": "Meadow Fawn",
+      "image": "images/fawn.jpg",
+      "sound": "sounds/fawn.wav"
+    },
+    {
+      "id": "bear_cub",
+      "name": "Bear Cub",
+      "image": "images/bear_cub.jpg",
+      "sound": "sounds/bear_cub.wav"
+    },
+    {
+      "id": "lamb",
+      "name": "Spring Lamb",
+      "image": "images/lamb.jpg",
+      "sound": "sounds/lamb.wav"
+    },
+    {
+      "id": "kitten",
+      "name": "Tabby Kitten",
+      "image": "images/kitten.jpg",
+      "sound": "sounds/kitten.wav"
+    },
+    {
+      "id": "puppy",
+      "name": "Farm Puppy",
+      "image": "images/puppy.jpg",
+      "sound": "sounds/puppy.wav"
+    },
+    {
+      "id": "bee",
+      "name": "Bumblebee",
+      "image": "images/bee.jpg",
+      "sound": "sounds/bee.wav"
+    },
+    {
+      "id": "cricket",
+      "name": "Meadow Cricket",
+      "image": "images/cricket.jpg",
+      "sound": "sounds/cricket.wav"
+    },
+    {
+      "id": "cow",
+      "name": "Dairy Cow",
+      "image": "images/cow.jpg",
+      "sound": "sounds/cow.wav"
+    }
+  ]
+}
