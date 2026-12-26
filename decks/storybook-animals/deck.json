@@ -4,103 +4,115 @@
   "cardBackColor": "#3B5233",
   "cardBackSymbol": "🌿",
   "coverImage": "images/bunny.jpg",
-  "winSound": "sounds/win.wav",
+  "winSound": "sounds/win.mp3",
   "cards": [
     {
       "id": "bunny",
       "name": "Bunny",
       "image": "images/bunny.jpg",
-      "sound": "sounds/bunny.wav"
+      "sound": "sounds/bunny.mp3"
     },
     {
       "id": "owl",
       "name": "Barn Owl",
       "image": "images/owl.jpg",
-      "sound": "sounds/owl.wav"
+      "sound": "sounds/owl.mp3"
     },
     {
       "id": "fox",
       "name": "Red Fox",
       "image": "images/fox.jpg",
-      "sound": "sounds/fox.wav"
+      "sound": "sounds/fox.mp3"
     },
     {
       "id": "frog",
-      "name": "Pond Frog",
+      "name": "Frog",
       "image": "images/frog.jpg",
-      "sound": "sounds/frog.wav"
+      "sound": "sounds/frog.mp3"
     },
     {
       "id": "duckling",
       "name": "Duckling",
       "image": "images/duckling.jpg",
-      "sound": "sounds/duckling.wav"
+      "sound": "sounds/duckling.mp3"
     },
     {
       "id": "squirrel",
       "name": "Red Squirrel",
       "image": "images/squirrel.jpg",
-      "sound": "sounds/squirrel.wav"
+      "sound": "sounds/squirrel.mp3"
     },
     {
       "id": "hedgehog",
       "name": "Hedgehog",
       "image": "images/hedgehog.jpg",
-      "sound": "sounds/hedgehog.wav"
+      "sound": "sounds/hedgehog.mp3"
     },
     {
       "id": "robin",
-      "name": "Songbird",
+      "name": "Robin",
       "image": "images/robin.jpg",
-      "sound": "sounds/robin.wav"
+      "sound": "sounds/robin.mp3"
     },
     {
       "id": "fawn",
-      "name": "Meadow Fawn",
+      "name": "Fawn",
       "image": "images/fawn.jpg",
-      "sound": "sounds/fawn.wav"
+      "sound": "sounds/fawn.mp3"
     },
     {
       "id": "bear_cub",
       "name": "Bear Cub",
       "image": "images/bear_cub.jpg",
-      "sound": "sounds/bear_cub.wav"
+      "sound": "sounds/bear_cub.mp3"
     },
     {
       "id": "lamb",
-      "name": "Spring Lamb",
+      "name": "Lamb",
       "image": "images/lamb.jpg",
-      "sound": "sounds/lamb.wav"
+      "sound": "sounds/lamb.mp3"
     },
     {
       "id": "kitten",
-      "name": "Tabby Kitten",
+      "name": "Kitten",
       "image": "images/kitten.jpg",
-      "sound": "sounds/kitten.wav"
+      "sound": "sounds/kitten.mp3"
     },
     {
       "id": "puppy",
-      "name": "Farm Puppy",
+      "name": "Puppy",
       "image": "images/puppy.jpg",
-      "sound": "sounds/puppy.wav"
+      "sound": "sounds/puppy.mp3"
     },
     {
       "id": "bee",
       "name": "Bumblebee",
       "image": "images/bee.jpg",
-      "sound": "sounds/bee.wav"
+      "sound": "sounds/bee.mp3"
     },
     {
       "id": "cricket",
-      "name": "Meadow Cricket",
+      "name": "Cricket",
       "image": "images/cricket.jpg",
-      "sound": "sounds/cricket.wav"
+      "sound": "sounds/cricket.mp3"
     },
     {
       "id": "cow",
-      "name": "Dairy Cow",
+      "name": "Cow",
       "image": "images/cow.jpg",
-      "sound": "sounds/cow.wav"
+      "sound": "sounds/cow.mp3"
+    },
+    {
+      "id": "toad",
+      "name": "Toad",
+      "image": "images/toad.jpg",
+      "sound": "sounds/toad.mp3"
+    },
+    {
+      "id": "turkey",
+      "name": "Turkey",
+      "image": "images/turkey.jpg",
+      "sound": "sounds/turkey.mp3"
     }
   ]
 }
