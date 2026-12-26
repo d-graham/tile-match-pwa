@@ -1,0 +1,106 @@
+{
+  "name": "Ancient Greece",
+  "accentColor": "#C45D2C",
+  "cardBackColor": "#171412",
+  "cardBackSymbol": "🏺",
+  "coverImage": "images/hoplite.jpg",
+  "winSound": "sounds/win.wav",
+  "cards": [
+    {
+      "id": "hoplite",
+      "name": "Athenian Hoplite",
+      "image": "images/hoplite.jpg",
+      "sound": "sounds/hoplite.wav"
+    },
+    {
+      "id": "sparta",
+      "name": "Spartan Warrior",
+      "image": "images/sparta.jpg",
+      "sound": "sounds/sparta.wav"
+    },
+    {
+      "id": "thebes",
+      "name": "Theban Sacred Band",
+      "image": "images/thebes.jpg",
+      "sound": "sounds/thebes.wav"
+    },
+    {
+      "id": "persian_wars",
+      "name": "Battle of Marathon",
+      "image": "images/persian_wars.jpg",
+      "sound": "sounds/persian_wars.wav"
+    },
+    {
+      "id": "trireme",
+      "name": "Athenian Trireme",
+      "image": "images/trireme.jpg",
+      "sound": "sounds/trireme.wav"
+    },
+    {
+      "id": "parthenon",
+      "name": "The Parthenon",
+      "image": "images/parthenon.jpg",
+      "sound": "sounds/parthenon.wav"
+    },
+    {
+      "id": "lion_gate",
+      "name": "Mycenaean Lion Gate",
+      "image": "images/lion_gate.jpg",
+      "sound": "sounds/lion_gate.wav"
+    },
+    {
+      "id": "oracle_delphi",
+      "name": "Oracle of Delphi",
+      "image": "images/oracle_delphi.jpg",
+      "sound": "sounds/oracle_delphi.wav"
+    },
+    {
+      "id": "greek_tragedy",
+      "name": "Greek Tragedy",
+      "image": "images/greek_tragedy.jpg",
+      "sound": "sounds/greek_tragedy.wav"
+    },
+    {
+      "id": "owl_coin",
+      "name": "Athenian Owl Coin",
+      "image": "images/owl_coin.jpg",
+      "sound": "sounds/owl_coin.wav"
+    },
+    {
+      "id": "olympia",
+      "name": "Olympic Runner",
+      "image": "images/olympia.jpg",
+      "sound": "sounds/olympia.wav"
+    },
+    {
+      "id": "kithara",
+      "name": "Greek Kithara",
+      "image": "images/kithara.jpg",
+      "sound": "sounds/kithara.wav"
+    },
+    {
+      "id": "odysseus",
+      "name": "Odysseus & Sirens",
+      "image": "images/odysseus.jpg",
+      "sound": "sounds/odysseus.wav"
+    },
+    {
+      "id": "minotaur",
+      "name": "The Minotaur",
+      "image": "images/minotaur.jpg",
+      "sound": "sounds/minotaur.wav"
+    },
+    {
+      "id": "pegasus",
+      "name": "Pegasus",
+      "image": "images/pegasus.jpg",
+      "sound": "sounds/pegasus.wav"
+    },
+    {
+      "id": "phalanx",
+      "name": "Macedonian Phalanx",
+      "image": "images/phalanx.jpg",
+      "sound": "sounds/phalanx.wav"
+    }
+  ]
+}
