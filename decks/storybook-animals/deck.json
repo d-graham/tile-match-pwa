@@ -2,7 +2,7 @@
   "name": "Storybook Animals",
   "accentColor": "#5E8C4A",
   "cardBackColor": "#3B5233",
-  "cardBackSymbol": "🌿",
+  "cardBackSymbol": "\ud83c\udf3f",
   "coverImage": "images/bunny.jpg",
   "winSound": "sounds/win.mp3",
   "cards": [
@@ -113,6 +113,12 @@
       "name": "Turkey",
       "image": "images/turkey.jpg",
       "sound": "sounds/turkey.mp3"
+    },
+    {
+      "id": "porcupine",
+      "name": "Porcupine",
+      "image": "images/porcupine.jpg",
+      "sound": "sounds/porcupine.mp3"
     }
   ]
 }
