@@ -4,78 +4,79 @@
   "cardBackColor": "#3b1f2b",
   "cardBackSymbol": "🎼",
   "coverImage": "images/beethoven.jpg",
+  "winSound": "sounds/win.mp3",
   "cards": [
     {
       "id": "beethoven",
       "name": "Beethoven",
       "image": "images/beethoven.jpg",
-      "sound": "sounds/beethoven.wav"
+      "sound": "sounds/beethoven.mp3"
     },
     {
       "id": "mozart",
       "name": "Mozart",
       "image": "images/mozart.jpg",
-      "sound": "sounds/mozart.wav"
+      "sound": "sounds/mozart.mp3"
     },
     {
       "id": "bach",
       "name": "Bach",
       "image": "images/bach.jpg",
-      "sound": "sounds/bach.wav"
+      "sound": "sounds/bach.mp3"
     },
     {
       "id": "vivaldi",
       "name": "Vivaldi",
       "image": "images/vivaldi.jpg",
-      "sound": "sounds/vivaldi.wav"
+      "sound": "sounds/vivaldi.mp3"
     },
     {
       "id": "tchaikovsky",
       "name": "Tchaikovsky",
       "image": "images/tchaikovsky.jpg",
-      "sound": "sounds/tchaikovsky.wav"
+      "sound": "sounds/tchaikovsky.mp3"
     },
     {
       "id": "chopin",
       "name": "Chopin",
       "image": "images/chopin.jpg",
-      "sound": "sounds/chopin.wav"
+      "sound": "sounds/chopin.mp3"
     },
     {
       "id": "grieg",
       "name": "Grieg",
       "image": "images/grieg.jpg",
-      "sound": "sounds/grieg.wav"
+      "sound": "sounds/grieg.mp3"
     },
     {
       "id": "rossini",
       "name": "Rossini",
       "image": "images/rossini.jpg",
-      "sound": "sounds/rossini.wav"
+      "sound": "sounds/rossini.mp3"
     },
     {
       "id": "saint-saens",
       "name": "Saint-Saëns",
       "image": "images/saint-saens.jpg",
-      "sound": "sounds/saint-saens.wav"
+      "sound": "sounds/saint-saens.mp3"
     },
     {
       "id": "brahms",
       "name": "Brahms",
       "image": "images/brahms.jpg",
-      "sound": "sounds/brahms.wav"
+      "sound": "sounds/brahms.mp3"
     },
     {
       "id": "debussy",
       "name": "Debussy",
       "image": "images/debussy.jpg",
-      "sound": "sounds/debussy.wav"
+      "sound": "sounds/debussy.mp3"
     },
     {
       "id": "strauss",
       "name": "Strauss",
       "image": "images/strauss.jpg",
-      "sound": "sounds/strauss.wav"
+      "sound": "sounds/strauss.mp3"
     }
   ]
 }
