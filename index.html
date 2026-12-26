@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#14122b">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Tile Match</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <button id="deckBtn" class="btn" type="button" aria-haspopup="dialog">Decks</button>
+
+      <div class="stats" aria-live="polite">
+        <div class="stat">
+          <span class="stat-label">Moves</span>
+          <span id="moves" class="stat-value">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Matches</span>
+          <span id="matches" class="stat-value">0 / 12</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="soundBtn" class="btn btn-icon" type="button" aria-pressed="true" aria-label="Sound on">🔊</button>
+        <button id="newGameBtn" class="btn btn-primary" type="button">New Game</button>
+      </div>
+    </header>
+
+    <main class="board-area">
+      <div id="board" class="board" role="grid" aria-label="Matching tiles"></div>
+      <p id="status" class="status" hidden></p>
+    </main>
+  </div>
+
+  <!-- Deck picker -->
+  <div id="deckModal" class="overlay" hidden>
+    <div class="panel" role="dialog" aria-modal="true" aria-labelledby="deckTitle">
+      <div class="panel-head">
+        <h2 id="deckTitle">Choose a Deck</h2>
+        <button id="deckCloseBtn" class="btn btn-icon" type="button" aria-label="Close">✕</button>
+      </div>
+      <div id="deckList" class="deck-list"></div>
+    </div>
+  </div>
+
+  <!-- Win celebration -->
+  <div id="winModal" class="overlay" hidden>
+    <div class="panel win-panel" role="dialog" aria-modal="true" aria-labelledby="winTitle">
+      <div class="win-stars" aria-hidden="true">⭐ 🎉 ⭐</div>
+      <h2 id="winTitle">You did it!</h2>
+      <p id="winMessage" class="win-message"></p>
+      <div class="win-actions">
+        <button id="playAgainBtn" class="btn btn-primary btn-big" type="button">Play Again</button>
+        <button id="winDecksBtn" class="btn btn-big" type="button">Choose Deck</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

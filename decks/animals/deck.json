@@ -1,0 +1,81 @@
+{
+  "name": "Animals",
+  "accentColor": "#F59E0B",
+  "cardBackColor": "#7C3AED",
+  "cardBackSymbol": "🐾",
+  "coverImage": "images/lion.svg",
+  "cards": [
+    {
+      "id": "cat",
+      "name": "Cat",
+      "image": "images/cat.svg",
+      "sound": "sounds/cat.wav"
+    },
+    {
+      "id": "dog",
+      "name": "Dog",
+      "image": "images/dog.svg",
+      "sound": "sounds/dog.wav"
+    },
+    {
+      "id": "lion",
+      "name": "Lion",
+      "image": "images/lion.svg",
+      "sound": "sounds/lion.wav"
+    },
+    {
+      "id": "frog",
+      "name": "Frog",
+      "image": "images/frog.svg",
+      "sound": "sounds/frog.wav"
+    },
+    {
+      "id": "owl",
+      "name": "Owl",
+      "image": "images/owl.svg",
+      "sound": "sounds/owl.wav"
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "image": "images/fox.svg",
+      "sound": "sounds/fox.wav"
+    },
+    {
+      "id": "bear",
+      "name": "Bear",
+      "image": "images/bear.svg",
+      "sound": "sounds/bear.wav"
+    },
+    {
+      "id": "whale",
+      "name": "Whale",
+      "image": "images/whale.svg",
+      "sound": "sounds/whale.wav"
+    },
+    {
+      "id": "bee",
+      "name": "Bee",
+      "image": "images/bee.svg",
+      "sound": "sounds/bee.wav"
+    },
+    {
+      "id": "butterfly",
+      "name": "Butterfly",
+      "image": "images/butterfly.svg",
+      "sound": "sounds/butterfly.wav"
+    },
+    {
+      "id": "bunny",
+      "name": "Bunny",
+      "image": "images/bunny.svg",
+      "sound": "sounds/bunny.wav"
+    },
+    {
+      "id": "turtle",
+      "name": "Turtle",
+      "image": "images/turtle.svg",
+      "sound": "sounds/turtle.wav"
+    }
+  ]
+}

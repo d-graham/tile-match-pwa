@@ -1,0 +1,81 @@
+{
+  "name": "Space",
+  "accentColor": "#38BDF8",
+  "cardBackColor": "#1E3A8A",
+  "cardBackSymbol": "🚀",
+  "coverImage": "images/rocket.svg",
+  "cards": [
+    {
+      "id": "rocket",
+      "name": "Rocket",
+      "image": "images/rocket.svg",
+      "sound": "sounds/rocket.wav"
+    },
+    {
+      "id": "planet",
+      "name": "Planet",
+      "image": "images/planet.svg",
+      "sound": "sounds/planet.wav"
+    },
+    {
+      "id": "moon",
+      "name": "Moon",
+      "image": "images/moon.svg",
+      "sound": "sounds/moon.wav"
+    },
+    {
+      "id": "sun",
+      "name": "Sun",
+      "image": "images/sun.svg",
+      "sound": "sounds/sun.wav"
+    },
+    {
+      "id": "star",
+      "name": "Star",
+      "image": "images/star.svg",
+      "sound": "sounds/star.wav"
+    },
+    {
+      "id": "comet",
+      "name": "Comet",
+      "image": "images/comet.svg",
+      "sound": "sounds/comet.wav"
+    },
+    {
+      "id": "ufo",
+      "name": "Ufo",
+      "image": "images/ufo.svg",
+      "sound": "sounds/ufo.wav"
+    },
+    {
+      "id": "astronaut",
+      "name": "Astronaut",
+      "image": "images/astronaut.svg",
+      "sound": "sounds/astronaut.wav"
+    },
+    {
+      "id": "satellite",
+      "name": "Satellite",
+      "image": "images/satellite.svg",
+      "sound": "sounds/satellite.wav"
+    },
+    {
+      "id": "galaxy",
+      "name": "Galaxy",
+      "image": "images/galaxy.svg",
+      "sound": "sounds/galaxy.wav"
+    },
+    {
+      "id": "telescope",
+      "name": "Telescope",
+      "image": "images/telescope.svg",
+      "sound": "sounds/telescope.wav"
+    },
+    {
+      "id": "meteor",
+      "name": "Meteor",
+      "image": "images/meteor.svg",
+      "sound": "sounds/meteor.wav"
+    }
+  ]
+}
