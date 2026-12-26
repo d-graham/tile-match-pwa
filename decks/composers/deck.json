@@ -1,0 +1,81 @@
+{
+  "name": "Classical Composers",
+  "accentColor": "#d4af37",
+  "cardBackColor": "#3b1f2b",
+  "cardBackSymbol": "🎼",
+  "coverImage": "images/beethoven.jpg",
+  "cards": [
+    {
+      "id": "beethoven",
+      "name": "Beethoven",
+      "image": "images/beethoven.jpg",
+      "sound": "sounds/beethoven.wav"
+    },
+    {
+      "id": "mozart",
+      "name": "Mozart",
+      "image": "images/mozart.jpg",
+      "sound": "sounds/mozart.wav"
+    },
+    {
+      "id": "bach",
+      "name": "Bach",
+      "image": "images/bach.jpg",
+      "sound": "sounds/bach.wav"
+    },
+    {
+      "id": "vivaldi",
+      "name": "Vivaldi",
+      "image": "images/vivaldi.jpg",
+      "sound": "sounds/vivaldi.wav"
+    },
+    {
+      "id": "tchaikovsky",
+      "name": "Tchaikovsky",
+      "image": "images/tchaikovsky.jpg",
+      "sound": "sounds/tchaikovsky.wav"
+    },
+    {
+      "id": "chopin",
+      "name": "Chopin",
+      "image": "images/chopin.jpg",
+      "sound": "sounds/chopin.wav"
+    },
+    {
+      "id": "grieg",
+      "name": "Grieg",
+      "image": "images/grieg.jpg",
+      "sound": "sounds/grieg.wav"
+    },
+    {
+      "id": "rossini",
+      "name": "Rossini",
+      "image": "images/rossini.jpg",
+      "sound": "sounds/rossini.wav"
+    },
+    {
+      "id": "saint-saens",
+      "name": "Saint-Saëns",
+      "image": "images/saint-saens.jpg",
+      "sound": "sounds/saint-saens.wav"
+    },
+    {
+      "id": "brahms",
+      "name": "Brahms",
+      "image": "images/brahms.jpg",
+      "sound": "sounds/brahms.wav"
+    },
+    {
+      "id": "debussy",
+      "name": "Debussy",
+      "image": "images/debussy.jpg",
+      "sound": "sounds/debussy.wav"
+    },
+    {
+      "id": "strauss",
+      "name": "Strauss",
+      "image": "images/strauss.jpg",
+      "sound": "sounds/strauss.wav"
+    }
+  ]
+}
