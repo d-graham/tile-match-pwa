@@ -1,0 +1,82 @@
+{
+  "name": "Ancient Rome",
+  "accentColor": "#9E3B2B",
+  "cardBackColor": "#3D1C16",
+  "cardBackSymbol": "🦅",
+  "coverImage": "images/aquila.jpg",
+  "winSound": "sounds/win.wav",
+  "cards": [
+    {
+      "id": "hastatus",
+      "name": "Hastatus",
+      "image": "images/hastatus.jpg",
+      "sound": "sounds/hastatus.wav"
+    },
+    {
+      "id": "senator",
+      "name": "Roman Senator",
+      "image": "images/senator.jpg",
+      "sound": "sounds/senator.wav"
+    },
+    {
+      "id": "hadrians_wall",
+      "name": "Hadrian's Wall",
+      "image": "images/hadrians_wall.jpg",
+      "sound": "sounds/hadrians_wall.wav"
+    },
+    {
+      "id": "aquae_sulis",
+      "name": "Aquae Sulis",
+      "image": "images/aquae_sulis.jpg",
+      "sound": "sounds/aquae_sulis.wav"
+    },
+    {
+      "id": "via_appia",
+      "name": "Via Appia",
+      "image": "images/via_appia.jpg",
+      "sound": "sounds/via_appia.wav"
+    },
+    {
+      "id": "aqueduct",
+      "name": "Aqueduct",
+      "image": "images/aqueduct.jpg",
+      "sound": "sounds/aqueduct.wav"
+    },
+    {
+      "id": "lararium",
+      "name": "Pompeii Lararium",
+      "image": "images/lararium.jpg",
+      "sound": "sounds/lararium.wav"
+    },
+    {
+      "id": "pantheon",
+      "name": "Pantheon",
+      "image": "images/pantheon.jpg",
+      "sound": "sounds/pantheon.wav"
+    },
+    {
+      "id": "aquila",
+      "name": "Legion Aquila",
+      "image": "images/aquila.jpg",
+      "sound": "sounds/aquila.wav"
+    },
+    {
+      "id": "chariot",
+      "name": "Circus Chariot",
+      "image": "images/chariot.jpg",
+      "sound": "sounds/chariot.wav"
+    },
+    {
+      "id": "galley",
+      "name": "Roman Galley",
+      "image": "images/galley.jpg",
+      "sound": "sounds/galley.wav"
+    },
+    {
+      "id": "denarius",
+      "name": "Silver Denarius",
+      "image": "images/denarius.jpg",
+      "sound": "sounds/denarius.wav"
+    }
+  ]
+}
