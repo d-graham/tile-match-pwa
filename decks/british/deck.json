@@ -1,0 +1,106 @@
+{
+  "name": "British Spirits & Fairies",
+  "accentColor": "#6B7A4A",
+  "cardBackColor": "#3A3326",
+  "cardBackSymbol": "🌿",
+  "coverImage": "images/fairy_ring.jpg",
+  "winSound": "sounds/win.mp3",
+  "cards": [
+    {
+      "id": "hearth_fairy",
+      "name": "The Hearth Fairy",
+      "image": "images/hearth_fairy.jpg",
+      "sound": "sounds/hearth_fairy.mp3"
+    },
+    {
+      "id": "will_o_the_wisp",
+      "name": "Will-o'-the-Wisp",
+      "image": "images/will_o_the_wisp.jpg",
+      "sound": "sounds/will_o_the_wisp.mp3"
+    },
+    {
+      "id": "brownie",
+      "name": "The Brownie",
+      "image": "images/brownie.jpg",
+      "sound": "sounds/brownie.mp3"
+    },
+    {
+      "id": "kelpie",
+      "name": "The Kelpie",
+      "image": "images/kelpie.jpg",
+      "sound": "sounds/kelpie.mp3"
+    },
+    {
+      "id": "selkie",
+      "name": "The Selkie",
+      "image": "images/selkie.jpg",
+      "sound": "sounds/selkie.mp3"
+    },
+    {
+      "id": "fairy_ring",
+      "name": "The Fairy Ring",
+      "image": "images/fairy_ring.jpg",
+      "sound": "sounds/fairy_ring.mp3"
+    },
+    {
+      "id": "puck",
+      "name": "Puck (Robin Goodfellow)",
+      "image": "images/puck.jpg",
+      "sound": "sounds/puck.mp3"
+    },
+    {
+      "id": "green_man",
+      "name": "The Green Man",
+      "image": "images/green_man.jpg",
+      "sound": "sounds/green_man.mp3"
+    },
+    {
+      "id": "hobgoblin",
+      "name": "The Hobgoblin",
+      "image": "images/hobgoblin.jpg",
+      "sound": "sounds/hobgoblin.mp3"
+    },
+    {
+      "id": "boggart",
+      "name": "The Boggart",
+      "image": "images/boggart.jpg",
+      "sound": "sounds/boggart.mp3"
+    },
+    {
+      "id": "black_shuck",
+      "name": "Black Shuck",
+      "image": "images/black_shuck.jpg",
+      "sound": "sounds/black_shuck.mp3"
+    },
+    {
+      "id": "knockers",
+      "name": "The Knockers",
+      "image": "images/knockers.jpg",
+      "sound": "sounds/knockers.mp3"
+    },
+    {
+      "id": "pixies",
+      "name": "The Pixies",
+      "image": "images/pixies.jpg",
+      "sound": "sounds/pixies.mp3"
+    },
+    {
+      "id": "changeling",
+      "name": "The Changeling",
+      "image": "images/changeling.jpg",
+      "sound": "sounds/changeling.mp3"
+    },
+    {
+      "id": "wulver",
+      "name": "The Wulver",
+      "image": "images/wulver.jpg",
+      "sound": "sounds/wulver.mp3"
+    },
+    {
+      "id": "fairy_mound",
+      "name": "The Fairy Mound",
+      "image": "images/fairy_mound.jpg",
+      "sound": "sounds/fairy_mound.mp3"
+    }
+  ]
+}

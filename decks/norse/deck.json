@@ -1,0 +1,118 @@
+{
+  "name": "Norse Myth & Folklore",
+  "accentColor": "#c89b3c",
+  "cardBackColor": "#243440",
+  "cardBackSymbol": "ᛉ",
+  "coverImage": "images/thor-chariot.jpg",
+  "winSound": "sounds/win.mp3",
+  "cards": [
+    {
+      "id": "thor-chariot",
+      "name": "Thor's Goat-Chariot",
+      "image": "images/thor-chariot.jpg",
+      "sound": "sounds/thor-chariot.mp3"
+    },
+    {
+      "id": "odin-sleipnir",
+      "name": "Odin on Sleipnir",
+      "image": "images/odin-sleipnir.jpg",
+      "sound": "sounds/odin-sleipnir.mp3"
+    },
+    {
+      "id": "yggdrasil",
+      "name": "Yggdrasil",
+      "image": "images/yggdrasil.jpg",
+      "sound": "sounds/yggdrasil.mp3"
+    },
+    {
+      "id": "freyja-cats",
+      "name": "Freyja's Cat-Chariot",
+      "image": "images/freyja-cats.jpg",
+      "sound": "sounds/freyja-cats.mp3"
+    },
+    {
+      "id": "loki",
+      "name": "Loki the Trickster",
+      "image": "images/loki.jpg",
+      "sound": "sounds/loki.mp3"
+    },
+    {
+      "id": "valkyrie-valhalla",
+      "name": "Valkyrie & Valhalla",
+      "image": "images/valkyrie-valhalla.jpg",
+      "sound": "sounds/valkyrie-valhalla.mp3"
+    },
+    {
+      "id": "dwarven-forge",
+      "name": "Dwarven Forge",
+      "image": "images/dwarven-forge.jpg",
+      "sound": "sounds/dwarven-forge.mp3"
+    },
+    {
+      "id": "heimdall",
+      "name": "Heimdall & Gjallarhorn",
+      "image": "images/heimdall.jpg",
+      "sound": "sounds/heimdall.mp3"
+    },
+    {
+      "id": "fenrir",
+      "name": "Fenrir the Great Wolf",
+      "image": "images/fenrir.jpg",
+      "sound": "sounds/fenrir.mp3"
+    },
+    {
+      "id": "jormungandr",
+      "name": "Jörmungandr",
+      "image": "images/jormungandr.jpg",
+      "sound": "sounds/jormungandr.mp3"
+    },
+    {
+      "id": "skidbladnir",
+      "name": "Skíðblaðnir",
+      "image": "images/skidbladnir.jpg",
+      "sound": "sounds/skidbladnir.mp3"
+    },
+    {
+      "id": "ragnarok",
+      "name": "Ragnarök",
+      "image": "images/ragnarok.jpg",
+      "sound": "sounds/ragnarok.mp3"
+    },
+    {
+      "id": "barnstokkr",
+      "name": "Barnstokkr",
+      "image": "images/barnstokkr.jpg",
+      "sound": "sounds/barnstokkr.mp3"
+    },
+    {
+      "id": "fafnir",
+      "name": "Fáfnir the Dragon",
+      "image": "images/fafnir.jpg",
+      "sound": "sounds/fafnir.mp3"
+    },
+    {
+      "id": "odin-runes",
+      "name": "The Runes",
+      "image": "images/odin-runes.jpg",
+      "sound": "sounds/odin-runes.mp3"
+    },
+    {
+      "id": "tyr",
+      "name": "Týr",
+      "image": "images/tyr.jpg",
+      "sound": "sounds/tyr.mp3"
+    },
+    {
+      "id": "ing-gullinbursti",
+      "name": "Ing & Gullinbursti",
+      "image": "images/ing-gullinbursti.jpg",
+      "sound": "sounds/ing-gullinbursti.mp3"
+    },
+    {
+      "id": "ratatoskr",
+      "name": "Ratatoskr",
+      "image": "images/ratatoskr.jpg",
+      "sound": "sounds/ratatoskr.mp3"
+    }
+  ]
+}

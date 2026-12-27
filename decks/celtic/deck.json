@@ -1,0 +1,106 @@
+{
+  "name": "Celtic Myth & Folklore",
+  "accentColor": "#6E8B5A",
+  "cardBackColor": "#2F3B2A",
+  "cardBackSymbol": "🍀",
+  "coverImage": "images/white_stag.jpg",
+  "winSound": "sounds/win.mp3",
+  "cards": [
+    {
+      "id": "white_stag",
+      "name": "White Stag of the Otherworld",
+      "image": "images/white_stag.jpg",
+      "sound": "sounds/white_stag.mp3"
+    },
+    {
+      "id": "salmon_of_knowledge",
+      "name": "Salmon of Knowledge",
+      "image": "images/salmon_of_knowledge.jpg",
+      "sound": "sounds/salmon_of_knowledge.mp3"
+    },
+    {
+      "id": "children_of_lir",
+      "name": "Children of Lir",
+      "image": "images/children_of_lir.jpg",
+      "sound": "sounds/children_of_lir.mp3"
+    },
+    {
+      "id": "dagdas_harp",
+      "name": "The Dagda's Harp",
+      "image": "images/dagdas_harp.jpg",
+      "sound": "sounds/dagdas_harp.mp3"
+    },
+    {
+      "id": "giants_causeway",
+      "name": "Giant's Causeway",
+      "image": "images/giants_causeway.jpg",
+      "sound": "sounds/giants_causeway.mp3"
+    },
+    {
+      "id": "red_dragon",
+      "name": "Red Dragon of Dinas Emrys",
+      "image": "images/red_dragon.jpg",
+      "sound": "sounds/red_dragon.mp3"
+    },
+    {
+      "id": "cu_chulainn",
+      "name": "Cú Chulainn",
+      "image": "images/cu_chulainn.jpg",
+      "sound": "sounds/cu_chulainn.mp3"
+    },
+    {
+      "id": "tir_na_nog",
+      "name": "Tír na nÓg",
+      "image": "images/tir_na_nog.jpg",
+      "sound": "sounds/tir_na_nog.mp3"
+    },
+    {
+      "id": "oisin_niamh",
+      "name": "Oisín & Niamh",
+      "image": "images/oisin_niamh.jpg",
+      "sound": "sounds/oisin_niamh.mp3"
+    },
+    {
+      "id": "morrigan",
+      "name": "The Morrígan",
+      "image": "images/morrigan.jpg",
+      "sound": "sounds/morrigan.mp3"
+    },
+    {
+      "id": "newgrange",
+      "name": "Newgrange",
+      "image": "images/newgrange.jpg",
+      "sound": "sounds/newgrange.mp3"
+    },
+    {
+      "id": "puca",
+      "name": "The Púca",
+      "image": "images/puca.jpg",
+      "sound": "sounds/puca.mp3"
+    },
+    {
+      "id": "cauldron_rebirth",
+      "name": "Cauldron of Rebirth",
+      "image": "images/cauldron_rebirth.jpg",
+      "sound": "sounds/cauldron_rebirth.mp3"
+    },
+    {
+      "id": "fionn_bran",
+      "name": "Fionn & Bran",
+      "image": "images/fionn_bran.jpg",
+      "sound": "sounds/fionn_bran.mp3"
+    },
+    {
+      "id": "blodeuwedd",
+      "name": "Blodeuwedd",
+      "image": "images/blodeuwedd.jpg",
+      "sound": "sounds/blodeuwedd.mp3"
+    },
+    {
+      "id": "banshee",
+      "name": "The Banshee",
+      "image": "images/banshee.jpg",
+      "sound": "sounds/banshee.mp3"
+    }
+  ]
+}
